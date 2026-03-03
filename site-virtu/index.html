@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Virt.ù — Missão Manual de Marca</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div id="dna-loader">
+    <canvas id="loader-canvas" width="50" height="80"></canvas>
+  </div>
+
+<!-- NAV: logo à esquerda, pílula à direita -->
+<nav id="navbar">
+  <div class="nav-pill">
+    <a class="nav-logo-inside" href="#" onclick="showPage('home')">
+     <img src="imagens/Logo-Clara.png" alt="Virtù" class="logo-img">
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#" onclick="showPage('home');closeNav()" class="active" data-page="home">Home</a></li>
+      <li><a href="#" onclick="showPage('servicos');closeNav()" data-page="servicos">Serviços</a></li>
+      <li><a href="#" onclick="showPage('contato');closeNav()" data-page="contato">Contato</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+<!-- ══════════ PAGE: HOME ══════════ -->
+<div id="page-home" class="page active">
+
+  <!-- NOSSA TRILHA -->
+  <div class="trilha-wrapper">
+    <div class="trilha-sticky">
+      <canvas id="trilha-dna"></canvas>
+
+      <div class="trilha-content-side">
+
+        <div class="trilha-item" data-threshold="0.08">
+          <h2 class="trilha-title color-brown">Base = Ciência</h2>
+          <p>A raiz de tudo. Antes de criar, investigamos. O diagnóstico profundo que transforma percepção em estratégia sólida.</p>
+        </div>
+
+        <div class="trilha-item indent-1" data-threshold="0.33">
+          <h2 class="trilha-title color-green">Vida = Processo</h2>
+          <p>A marca ganha vida no método. Cada etapa revela novas camadas de significado, construindo com intenção e consistência.</p>
+        </div>
+
+        <div class="trilha-item indent-2" data-threshold="0.60">
+          <h2 class="trilha-title color-blue">Olhar = Percepção</h2>
+          <p>Como o mundo enxerga sua marca importa tanto quanto o que ela é. Arquitetamos narrativas que transformam ponto de vista.</p>
+        </div>
+
+        <div class="trilha-item indent-3" data-threshold="0.94">
+          <h2 class="trilha-title color-red">Verdade = Resultado</h2>
+          <p>Materializar é tornar real. O resultado nasce da honestidade entre propósito e entrega — marcas que ficam e transformam.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- UNIVERSO VIRTÙ: mulher + texto -->
+  <section class="universo-section">
+    <div class="universo-left">
+      <img src="imagens/mulher.png" alt="Universo Virtù" class="universo-mulher">
+      <!-- partículas do DNA continuam flutuando aqui via canvas fixo -->
+    </div>
+    <div class="universo-right">
+      <div class="universo-divider"></div>
+      <h2 class="universo-title">Bem vindo ao Universo Virtús</h2>
+      <p class="universo-text">
+        Na Virt.ù, acreditamos que tudo se conecta. Nossa marca não é apenas um símbolo gráfico ou uma escolha estética; é uma forma artística de expressar como vemos o mundo. Ela nasce da união entre a arte, a ciência e a filosofia, materializando-se através de cada ideia e interpretação do que existe e do que ainda pode vir a ser.
+      </p>
+        <p>Para nós, construir uma marca é um processo contínuo de aprendizado. Observamos, experimentamos e testamos novas possibilidades porque entendemos que cada percepção depende de um ponto de vista único.</p>
+      </div>
+    </div>
+  </section>
+
+<!-- ══════════ CARDS SECTION ══════════ -->
+<section class="cards-section">
+  <div class="container">
+    <div class="cards-label">Nossa essência</div>
+    <div class="cards-grid">
+
+      <!-- CARD 1 -->
+      <div class="card" id="card1">
+        <canvas class="card-canvas" id="canvas1"></canvas>
+        <div class="card-content">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24"><path d="M9 3l2 4M9 3L7 7m2-4h4m0 0l2 4m-2-4v0M7 7h10M7 7l-2 8h14l-2-8"/><circle cx="12" cy="18" r="2"/><line x1="12" y1="20" x2="12" y2="23"/><line x1="9" y1="23" x2="15" y2="23"/></svg>
+          </div>
+          <h3 class="card-title">Base é Ciência</h3>
+          <div class="card-line"></div>
+          <p class="card-desc">Antes de criar, investigamos. O diagnóstico profundo transforma percepção em estratégia sólida e duradoura.</p>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="card" id="card2">
+        <canvas class="card-canvas" id="canvas2"></canvas>
+        <div class="card-content">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 12c-2-2.5-4-4-6-4a4 4 0 0 0 0 8c2 0 4-1.5 6-4z"/><path d="M12 12c2 2.5 4 4 6 4a4 4 0 0 0 0-8c-2 0-4 1.5-6 4z"/></svg>
+          </div>
+          <h3 class="card-title">Vida é Processo</h3>
+          <div class="card-line"></div>
+          <p class="card-desc">A marca ganha vida no método. Cada etapa revela novas camadas de significado, construindo com intenção.</p>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="card" id="card3">
+        <canvas class="card-canvas" id="canvas3"></canvas>
+        <div class="card-content">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/><path d="M12 9 Q14 7 16 9"/></svg>
+          </div>
+          <h3 class="card-title">Olhar é Percepção</h3>
+          <div class="card-line"></div>
+          <p class="card-desc">Como o mundo enxerga sua marca importa tanto quanto o que ela é. Arquitetamos narrativas que transformam.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════ PAGE: SERVIÇOS ══════════ -->
+<div id="page-servicos" class="page">
+  <section class="services-hero">
+    <div class="services-hero-bg"></div>
+    <div class="container" style="position:relative;z-index:2;">
+      <p class="label fade-up">O que fazemos</p>
+      <h1 class="fade-up">Serviços</h1>
+      <p class="fade-up">Cada entrega nasce de um processo que vai à raiz. Não oferecemos soluções prontas — arquitetamos caminhos únicos.</p>
+    </div>
+  </section>
+  <section class="services-list">
+    <div class="container">
+      <div class="service-item fade-up">
+        <div class="service-num">01</div>
+        <div class="service-content"><h3>Diagnóstico Estratégico</h3><p>Investigamos a fundo o território da sua marca: mercado, concorrência, percepção atual e oportunidades invisíveis.</p></div>
+        <div class="service-tag">Investigar</div>
+      </div>
+      <div class="service-item fade-up" style="transition-delay:.1s">
+        <div class="service-num">02</div>
+        <div class="service-content"><h3>Manual de Marca</h3><p>Revelamos a essência da sua marca e a materializamos em um sistema visual e verbal coeso.</p></div>
+        <div class="service-tag">Revelar</div>
+      </div>
+      <div class="service-item fade-up" style="transition-delay:.2s">
+        <div class="service-num">03</div>
+        <div class="service-content"><h3>Estratégia de Comunicação</h3><p>Arquitetamos o plano que conecta sua marca ao seu cliente ideal. Canais, mensagens, momentos e métricas.</p></div>
+        <div class="service-tag">Arquitetar</div>
+      </div>
+      <div class="service-item fade-up" style="transition-delay:.3s">
+        <div class="service-num">04</div>
+        <div class="service-content"><h3>Gestão de Marca</h3><p>Materializamos a estratégia no dia a dia: gestão de redes, produção de conteúdo e acompanhamento contínuo.</p></div>
+        <div class="service-tag">Materializar</div>
+      </div>
+      <div class="service-item fade-up" style="transition-delay:.4s">
+        <div class="service-num">05</div>
+        <div class="service-content"><h3>Consultoria Alimentícia</h3><p>Especialidade da Virt.ù: marcas do setor alimentício, de pequenos negócios a redes consolidadas.</p></div>
+        <div class="service-tag">Especialidade</div>
+      </div>
+      <div class="service-item fade-up" style="transition-delay:.5s">
+        <div class="service-num">06</div>
+        <div class="service-content"><h3>Naming & Posicionamento</h3><p>Do nome ao posicionamento — encontramos a palavra certa, o lugar certo, o momento certo.</p></div>
+        <div class="service-tag">Revelar</div>
+      </div>
+    </div>
+  </section>
+  <div class="divider"></div>
+  <section class="services-cta" style="background:linear-gradient(180deg,var(--sfumato),var(--carbono));text-align:center;padding:5rem 0;">
+    <div class="container">
+      <p class="label" style="justify-content:center;margin-bottom:1.5rem;">Próximo passo</p>
+      <h2 style="font-family:'P22DaVinci',serif;font-size:clamp(1.5rem,4vw,2.5rem);color:var(--pergaminho);font-weight:400;margin-bottom:2.5rem;line-height:1.5;">"Vamos investigar juntos<br>o que a sua marca tem de mais verdadeiro?"</h2>
+      <a href="#" onclick="showPage('contato')" class="btn"><span>Fale com a Virt.ù</span></a>
+    </div>
+  </section>
+</div>
+
+
+<!-- ══════════ PAGE: CONTATO ══════════ -->
+<div id="page-contato" class="page">
+  <section class="contact-hero">
+    <div class="contact-hero-texture"></div>
+    <div class="container">
+      <p class="label fade-up" style="position:relative;z-index:2;">Vamos conversar</p>
+      <h1 class="fade-up">Contato</h1>
+    </div>
+  </section>
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="fade-up">
+          <p class="label">Onde encontrar</p>
+          <h2 style="font-family:'P22DaVinci',serif;font-size:clamp(1.5rem,3vw,2.2rem);color:var(--pergaminho);font-weight:400;margin:1rem 0 2rem;">Pronto para ir<br>na raiz?</h2>
+          <p style="font-size:0.9rem;line-height:1.9;color:var(--texto);margin-bottom:2rem;">Cada grande marca começa com uma conversa honesta. A Virt.ù escuta antes de propor.</p>
+          <div class="contact-detail"><div class="contact-detail-icon">✉</div><span><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="0d6e6263796c79624d7b647f7978236e6260236f7f">[email&#160;protected]</a></span></div>
+          <div class="contact-detail"><div class="contact-detail-icon">📱</div><span>(47) 00000-0000</span></div>
+          <div class="contact-detail"><div class="contact-detail-icon">📍</div><span>Joinville, SC — Brasil</span></div>
+        </div>
+        <div class="fade-up" style="transition-delay:.2s">
+          <form class="contact-form" onsubmit="return false;">
+            <div class="form-group"><label for="nome">Nome completo</label><input type="text" id="nome" placeholder="Seu nome"></div>
+            <div class="form-group"><label for="empresa">Empresa / Marca</label><input type="text" id="empresa" placeholder="Nome do seu negócio"></div>
+            <div class="form-group"><label for="email">E-mail</label><input type="email" id="email" placeholder="seu@email.com"></div>
+            <div class="form-group"><label for="telefone">WhatsApp</label><input type="tel" id="telefone" placeholder="(00) 00000-0000"></div>
+            <div class="form-group">
+              <label for="servico">Área de interesse</label>
+              <select id="servico">
+                <option value="" disabled selected>Selecione um serviço</option>
+                <option>Diagnóstico Estratégico</option><option>Manual de Marca</option>
+                <option>Estratégia de Comunicação</option><option>Gestão de Marca</option>
+                <option>Consultoria Alimentícia</option><option>Naming & Posicionamento</option>
+                <option>Outro</option>
+              </select>
+            </div>
+            <div class="form-group"><label for="mensagem">Conte-nos sobre seu projeto</label><textarea id="mensagem" placeholder="O que você quer transformar?"></textarea></div>
+            <button type="submit" class="btn" style="width:100%;justify-content:center;"><span>Enviar mensagem</span></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">Virtù</div>
+        <p>Investigamos. Revelamos. Arquitetamos. Materializamos.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">In</a>
+          <a href="#" class="social-btn">Li</a>
+          <a href="#" class="social-btn">W</a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Navegação</h4><ul>
+        <li><a href="#" onclick="showPage('home')">Home</a></li>
+        <li><a href="#" onclick="showPage('servicos')">Serviços</a></li>
+        <li><a href="#" onclick="showPage('contato')">Contato</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Serviços</h4><ul>
+        <li><a href="#">Diagnóstico Estratégico</a></li>
+        <li><a href="#">Manual de Marca</a></li>
+        <li><a href="#">Estratégia de Comunicação</a></li>
+        <li><a href="#">Gestão de Marca</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Contato</h4><ul>
+        <li><a href="#"><span class="__cf_email__" data-cfemail="e98a86879d889d86a99f809b9d9cc78a8684c78b9b">[email&#160;protected]</span></a></li>
+        <li><a href="#">(47) 00000-0000</a></li>
+        <li><a href="#">Joinville, SC</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2025 Virt.ù — Todos os direitos reservados</span>
+      <span>Tudo se conecta. Criar é ver além.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
